@@ -1,5 +1,7 @@
 # Hyperliquid Breakout Bot
 
+**English** · [Español](README.es.md)
+
 A rules-based perpetual futures trading bot for [Hyperliquid](https://hyperliquid.xyz), written in TypeScript, with hard-coded risk controls and a backtesting engine that includes fees, slippage and funding.
 
 **Outcome:** I built the execution layer, validated it on testnet, and then backtested the strategy on ~2.3 years of data. **The strategy did not pass the validation criteria I defined in advance, so I decided not to trade it with real money.** This repository documents the full process, including that decision.
@@ -66,6 +68,7 @@ Period: Aug 2024 – Dec 2026, 4h candles, USD 100 starting capital, 2% risk per
 
 ```
 src/
+  config.ts      Configuration and risk rules (reads .env)
   hl.ts          Hyperliquid client, market data and account state
   trading.ts     Order execution: open with stop, close all
   log.ts         Trade logging to CSV
@@ -92,6 +95,8 @@ npm run verificar        # type check
 ```
 
 Never commit your `.env`. Use an API wallet, never your main wallet's private key or seed phrase.
+
+Step-by-step guides (Spanish): [LEEME.md](LEEME.md) (Windows setup and first order) and [LEEME-BACKTEST.md](LEEME-BACKTEST.md).
 
 ## What I learned
 
