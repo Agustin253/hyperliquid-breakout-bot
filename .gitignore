@@ -1,0 +1,16 @@
+# Secretos: NUNCA se suben
+.env
+.env.*
+!.env.example
+
+# Dependencias
+node_modules/
+
+# Datos y resultados locales
+trades.csv
+data/
+resultados/
+
+# Sistema
+.DS_Store
+Thumbs.db
